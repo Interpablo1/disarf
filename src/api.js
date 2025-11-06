@@ -1,4 +1,4 @@
-export const BASE_URL = 'http://localhost:3001'
+export const BASE_URL = 'https://disarb.onrender.com'
 
 export async function login({ correo, contrasena }) {
   const res = await fetch(`${BASE_URL}/api/usuarios/login`, {
